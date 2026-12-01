@@ -3,8 +3,8 @@
     "2026-27": {
       "COGS": {
         "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR-pFK5zou3FdqmceGomf_NC47wKhhVhQxe5uwp18Kw32AyJGG3-Bfk-cJPac5YjW26rcCN-wVYWLj0/pub?gid=866922720&single=true&output=csv",
-        "fetched_at": "2026-11-13T15:18:01Z",
-        "content_hash": "b6348ee6944bdc23cb42dbcf8aaf5dc73c78324ce3af169d9da5fc85421100ce",
+        "fetched_at": "2026-12-01T05:39:41Z",
+        "content_hash": "a43c70d02d1e53fb0e7867b2b4fe7efcc288309afc9eeb0ae4cf4b52787b404b",
         "status": "tentative",
         "courses": {
           "COGS 1": [
@@ -243,7 +243,8 @@
           ],
           "COGS 186": [],
           "COGS 187A": [
-            "FA"
+            "FA",
+            "SP"
           ],
           "COGS 187B": [
             "WI"
@@ -259,7 +260,7 @@
       },
       "CSE": {
         "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRYc7qv9lyLh-F8EzlVcE2td3jObRp2B88ZIru9XQw0_G70kfDCjVRo64EWWDdEEkzyc_s1sX2JMfqb/pub?gid=684727614&single=true&output=csv",
-        "fetched_at": "2026-11-13T15:18:03Z",
+        "fetched_at": "2026-12-01T05:39:43Z",
         "content_hash": "8303879a2597d4752b28663f6367e12e8bbbfd14dfe40f0f147632dc9370f647",
         "status": "tentative",
         "courses": {
@@ -541,8 +542,8 @@
       },
       "DSC": {
         "source_url": "https://datascience.ucsd.edu/current-students/course-offerings/",
-        "fetched_at": "2026-11-13T15:18:07Z",
-        "content_hash": "85153f68e687ba55f51bf9ef3f915f0813db77dfb43e28878ae047c58f3b8420",
+        "fetched_at": "2026-12-01T05:39:48Z",
+        "content_hash": "7209ad6ccefd762baaa55fb941859a89c6adec23e6f4015cda893d2e8ae8a875",
         "status": "tentative",
         "courses": {
           "DSC 10": [
@@ -596,12 +597,16 @@
             "SP"
           ],
           "DSC 180A": [
-            "FA"
+            "FA",
+            "WI"
           ],
           "DSC 190": [
             "FA",
             "WI",
             "SP"
+          ],
+          "DSC 1": [
+            "WI"
           ],
           "DSC 100": [
             "WI",
@@ -627,7 +632,7 @@
       },
       "ECE": {
         "source_url": "https://ece.ucsd.edu/ece-tentative-course-list",
-        "fetched_at": "2026-11-13T15:18:08Z",
+        "fetched_at": "2026-12-01T05:39:49Z",
         "content_hash": "496034666447fa775a4ae07baa2b99fee104dcecf92f28312513492ca9ad0365",
         "status": "tentative",
         "courses": {
@@ -1114,8 +1119,8 @@
       },
       "MATH": {
         "source_url": "https://math.ucsd.edu/students/planned-course-offerings?year=2026-2027",
-        "fetched_at": "2026-11-13T15:18:10Z",
-        "content_hash": "88d5ada3c4390570a0f01013390ee1a0cfed60ea666efc34d3d7889b59a0c329",
+        "fetched_at": "2026-12-01T05:39:51Z",
+        "content_hash": "ddf99cdb7bab51798524516c05f32a776268d4692e1d44adc1519926b56ed4a3",
         "status": "tentative",
         "courses": {
           "MATH 2": [
@@ -1622,9 +1627,6 @@
             "SP"
           ],
           "MATH 271A": [
-            "WI"
-          ],
-          "MATH 271B": [
             "SP"
           ],
           "MATH 272A": [
@@ -1731,7 +1733,7 @@
       },
       "PHYS": {
         "source_url": "https://physics.ucsd.edu/students/courseofferings",
-        "fetched_at": "2026-11-13T15:18:11Z",
+        "fetched_at": "2026-12-01T05:39:53Z",
         "content_hash": "ed3a4ceeb8e1c76fbab116149cb71cc140f27a96155f6115cc1709117ad7553f",
         "status": "tentative",
         "courses": {
@@ -2129,61 +2131,61 @@
   "sources": {
     "cogs": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:01Z",
+      "fetched_at": "2026-12-01T05:39:41Z",
       "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR-pFK5zou3FdqmceGomf_NC47wKhhVhQxe5uwp18Kw32AyJGG3-Bfk-cJPac5YjW26rcCN-wVYWLj0/pub?gid=866922720&single=true&output=csv",
       "error": null
     },
     "cse": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:03Z",
+      "fetched_at": "2026-12-01T05:39:43Z",
       "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRYc7qv9lyLh-F8EzlVcE2td3jObRp2B88ZIru9XQw0_G70kfDCjVRo64EWWDdEEkzyc_s1sX2JMfqb/pub?gid=684727614&single=true&output=csv",
       "error": null
     },
     "dsc": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:07Z",
+      "fetched_at": "2026-12-01T05:39:48Z",
       "source_url": "https://datascience.ucsd.edu/current-students/course-offerings/",
       "error": null
     },
     "ece": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:08Z",
+      "fetched_at": "2026-12-01T05:39:49Z",
       "source_url": "https://ece.ucsd.edu/ece-tentative-course-list",
       "error": null
     },
     "math": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:10Z",
+      "fetched_at": "2026-12-01T05:39:51Z",
       "source_url": "https://math.ucsd.edu/students/planned-course-offerings?year=2026-2027",
       "error": null
     },
     "phys": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:11Z",
+      "fetched_at": "2026-12-01T05:39:53Z",
       "source_url": "https://physics.ucsd.edu/students/courseofferings",
       "error": null
     },
     "classplanner": {
       "ok": true,
-      "fetched_at": "2026-11-13T15:18:49Z",
+      "fetched_at": "2026-12-01T05:40:36Z",
       "source_url": "https://classplanner.apps.ucsd.edu/api/v1/public/catalog/terms",
       "error": null
     }
   },
   "scheduled": {
     "WI27": {
-      "last_full_refresh_at": "2026-11-06 01:38:11+00",
-      "fetched_at": "2026-11-13T15:18:31Z",
+      "last_full_refresh_at": "2026-11-30 16:21:14+00",
+      "fetched_at": "2026-12-01T05:40:16Z",
       "subjects": {
         "BIBC": 3,
-        "BILD": 10,
-        "CHEM": 50,
-        "COGS": 43,
-        "CSE": 74,
-        "DSC": 34,
+        "BILD": 11,
+        "CHEM": 52,
+        "COGS": 48,
+        "CSE": 75,
+        "DSC": 35,
         "ECE": 58,
         "MATH": 99,
-        "PHYS": 49
+        "PHYS": 48
       },
       "courses": [
         "BIBC 100",
@@ -2199,6 +2201,7 @@
         "BILD 62",
         "BILD 87",
         "BILD 88",
+        "BILD 99",
         "CHEM 100A",
         "CHEM 100B",
         "CHEM 105A",
@@ -2237,6 +2240,8 @@
         "CHEM 291",
         "CHEM 292",
         "CHEM 294",
+        "CHEM 297",
+        "CHEM 298",
         "CHEM 299",
         "CHEM 40A",
         "CHEM 40B",
@@ -2277,18 +2282,23 @@
         "COGS 181",
         "COGS 185",
         "COGS 187B",
-        "COGS 189",
         "COGS 193",
         "COGS 194",
+        "COGS 195P",
         "COGS 198",
+        "COGS 199",
         "COGS 201",
         "COGS 203",
         "COGS 205",
         "COGS 210A",
+        "COGS 210B",
         "COGS 211B",
         "COGS 229",
         "COGS 230",
         "COGS 260",
+        "COGS 290",
+        "COGS 298",
+        "COGS 299",
         "COGS 500",
         "COGS 87",
         "COGS 9",
@@ -2321,6 +2331,7 @@
         "CSE 190",
         "CSE 191",
         "CSE 197",
+        "CSE 198",
         "CSE 20",
         "CSE 202",
         "CSE 209B",
@@ -2384,7 +2395,6 @@
         "DSC 211",
         "DSC 212",
         "DSC 215R",
-        "DSC 232R",
         "DSC 240",
         "DSC 241",
         "DSC 244",
@@ -2394,12 +2404,14 @@
         "DSC 288R",
         "DSC 291",
         "DSC 293",
+        "DSC 294",
+        "DSC 299",
         "DSC 30",
         "DSC 40A",
         "DSC 40B",
         "DSC 500",
-        "DSC 599",
         "DSC 80",
+        "DSC 95",
         "ECE 101",
         "ECE 102",
         "ECE 103",
@@ -2502,6 +2514,7 @@
         "MATH 190B",
         "MATH 196",
         "MATH 197",
+        "MATH 199H",
         "MATH 2",
         "MATH 200B",
         "MATH 202B",
@@ -2534,7 +2547,6 @@
         "MATH 264B",
         "MATH 269",
         "MATH 270B",
-        "MATH 271A",
         "MATH 272B",
         "MATH 274",
         "MATH 277A",
@@ -2557,7 +2569,6 @@
         "MATH 87",
         "MATH 88",
         "MATH 95",
-        "PHYS 10",
         "PHYS 100B",
         "PHYS 105A",
         "PHYS 110B",
@@ -2609,8 +2620,8 @@
       ]
     },
     "FA26": {
-      "last_full_refresh_at": "2026-11-11 16:49:43+00",
-      "fetched_at": "2026-11-13T15:18:49Z",
+      "last_full_refresh_at": "2026-11-30 15:48:13+00",
+      "fetched_at": "2026-12-01T05:40:36Z",
       "subjects": {
         "BIBC": 3,
         "BILD": 11,
@@ -3056,5 +3067,5 @@
       ]
     }
   },
-  "generated_at": "2026-11-13T15:18:49Z"
+  "generated_at": "2026-12-01T05:40:36Z"
 }
